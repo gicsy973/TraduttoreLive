@@ -1,0 +1,17 @@
+{
+  "finestra": "ROB RUN",
+  "area": null,
+  "lingua_origine": "en",
+  "lingua_destinazione": "it",
+  "intervallo": 0.8,
+  "scala": 2,
+  "scala_auto": true,
+  "soglia": "auto",
+  "distanza": 4,
+  "posizione": "copri",
+  "font_famiglia": "Segoe UI",
+  "font_fattore": 1.05,
+  "priorita_bassa": true,
+  "mostra_originale": false,
+  "un_colpo": false
+}

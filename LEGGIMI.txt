@@ -1,0 +1,52 @@
+TraduttoreLive - Traduzione in tempo reale schermo (EN -> IT)
+===============================================================
+
+COSA FA
+-------
+Mostra la traduzione italiana sopra/sotto il testo inglese che appare
+a schermo (giochi, video, browser). Nessun tasto da premere: funziona
+in automatico mentre giochi.
+
+REQUISITI
+---------
+- Windows 10/11 (usa Windows OCR nativo, gia' incluso)
+- Gioco in finestra o borderless (NO fullscreen esclusivo)
+
+COME USARE
+----------
+1. Estrai la cartella dove vuoi (es. Documenti\TraduttoreLive)
+2. Apri il gioco, mettilo in finestra/borderless
+3. Modifica config.json se serve:
+   - "finestra": "ROB RUN"        <- parte del titolo della finestra del gioco
+   - "intervallo": 0.9            <- secondi tra un controllo e l'altro
+   - "posizione": "copri"         <- "copri" | "sotto" | "sopra"
+   - "font_fattore": 1.05         <- 1.0 = stessa altezza, >1 piu' grande
+4. Fai doppio click su TraduttoreLive.exe
+   (appare un'icona nella tray? no, gira in background)
+5. Per fermarlo: Task Manager -> TraduttoreLive.exe -> Fine operazione
+   oppure rilancia l'.exe (chiude l'istanza precedente da solo)
+
+OPZIONI DA RIGA DI COMANDO
+--------------------------
+TraduttoreLive.exe --finestra "NOME GIOCO"
+TraduttoreLive.exe --area 0,0,1920,1080       (area fissa invece della finestra)
+TraduttoreLive.exe --intervallo 0.5
+TraduttoreLive.exe --posizione sotto
+TraduttoreLive.exe --font-fattore 1.2
+TraduttoreLive.exe --prova                     (testa la traduzione senza overlay)
+TraduttoreLive.exe --stop                      (ferma l'istanza in esecuzione)
+
+CONSIGLI
+--------
+- Se il gioco lagga: alza "intervallo" a 1.5 o 2.0
+- Se il testo e' troppo piccolo/grande: cambia "font_fattore"
+- Se non prende la finestra giusta: usa --area x,y,larghezza,altezza
+- Prima volta una frase: ~0.7 s (chiama Google). Dopo: immediato (cache)
+
+FILE IN QUESTA CARTELLA
+-----------------------
+TraduttoreLive.exe   - il programma (53 MB, tutto incluso)
+config.json          - configurazione (modificabile con notepad)
+
+NESSUNA INSTALLAZIONE RICHIESTA: copia la cartella e funziona.
+Funziona anche da chiavetta USB.
